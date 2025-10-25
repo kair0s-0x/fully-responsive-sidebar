@@ -14,10 +14,6 @@ This project provides a fully responsive sidebar, built with Next.js, TypeScript
 - [Contributing](#contributing)
 - [License](#license)
 
-## Demo
-
-You can view a live demo of the responsive sidebar [here](https://fully-responsive-sidebar.vercel.app/inventory).
-
 ## Features
 
 - **Responsive Design**: The sidebar adapts to different screen sizes using Tailwind CSS, providing a consistent experience across devices.
@@ -43,7 +39,7 @@ You can view a live demo of the responsive sidebar [here](https://fully-responsi
 1. **Clone the repository**:
 
    ```bash
-   git clone https://github.com/sulaimanbiswas/fully-responsive-sidebar.git
+   git clone https://github.com/kair0s-0x/fully-responsive-sidebar.git
    ```
 
 2. **Navigate to the project directory**:
